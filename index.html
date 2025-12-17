@@ -1,79 +1,123 @@
-<!DOCTYPE html>
+    <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Excel Osayande | Portfolio</title>
-  <style>
-    /* ---------------- COLORS ---------------- */
-    :root {
-      --primary-blue: #0a4cff;
-      --secondary-blue: #3390ff;
-      --light-blue: #e6f0ff;
-      --dark-text: #333;
-      --white: #ffffff;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Excel Osayande | Your Growth VA</title>
 
-    /* ---------------- RESET ---------------- */
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body { font-family: Arial, sans-serif; color: var(--dark-text); background: var(--white); line-height: 1.6; }
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 
-    /* ---------------- NAVIGATION ---------------- */
-    nav {
-      position: sticky;
-      top: 0;
-      background: var(--white);
-      display: flex;
-      justify-content: space-around;
-      align-items: center;
-      padding: 12px 0;
-      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-      z-index: 10;
-    }
-    nav a { text-decoration: none; color: var(--dark-text); margin: 0 10px; font-weight: bold; }
-    nav a.cta { background: var(--primary-blue); color: var(--white); padding: 6px 12px; border-radius: 5px; }
-    nav a.cta:hover { background: #083ecf; }
+<style>
+  :root {
+    --primary-brown: #8B5E3C;
+    --secondary-brown: #A67850;
+    --text-dark: #3E2F2F;
+    --text-medium: #5A4B42;
+    --bg-light: #F5F1ED;
+    --white: #ffffff;
+  }
 
-    /* ---------------- HERO SECTION ---------------- */
-    #hero {
-      background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
-      height: 100vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      color: var(--white);
-      padding: 0 20px;
-    }
-    #hero h1 { font-size: 2rem; max-width: 90%; }
-    #hero p { margin-top: 15px; font-size: 1.2rem; }
-    #hero a { 
-      margin-top: 30px; 
-      padding: 12px 24px; 
-      background: var(--white); 
-      color: var(--primary-blue); 
-      text-decoration: none; 
-      border-radius: 5px; 
-      font-weight: bold;
-    }
-    #hero a:hover { background: #e6e6e6; }
+  * { margin:0; padding:0; box-sizing:border-box; scroll-behavior: smooth; }
 
-    /* ---------------- SECTIONS ---------------- */
-    section { padding: 60px 20px; max-width: 1000px; margin: auto; }
-    section:nth-child(even) { background: var(--light-blue); }
-    section h2 { color: var(--primary-blue); margin-bottom: 20px; font-size: 1.8rem; text-align: center; }
-    section p, section ul { text-align: center; margin-bottom: 20px; }
-    section ul { list-style: none; }
-    section ul li { margin: 10px 0; }
+  body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-dark);
+    background: var(--white);
+    line-height: 1.6;
+  }
 
-    /* ---------------- CTA BUTTONS ---------------- */
-    .btn { display: inline-block; padding: 10px 20px; background: var(--primary-blue); color: var(--white); border-radius: 5px; text-decoration: none; }
-    .btn:hover { background: #083ecf; }
+  nav {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    padding: 14px;
+    position: sticky;
+    top: 0;
+    background: var(--white);
+    z-index: 10;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  }
 
-    /* ---------------- IMAGES ---------------- */
-    img { max-width: 90%; margin: 20px auto; display: block; border-radius: 5px; }
-  </style>
+  nav a {
+    text-decoration: none;
+    color: var(--text-dark);
+    font-weight: 600;
+    transition: color 0.3s;
+  }
+
+  nav a:hover { color: var(--primary-brown); }
+
+  nav a.cta {
+    background: var(--primary-brown);
+    color: var(--white);
+    padding: 6px 14px;
+    border-radius: 5px;
+  }
+
+  /* HERO SECTION */
+  header#hero {
+    background: linear-gradient(135deg, var(--primary-brown), var(--secondary-brown));
+    text-align: center;
+    padding: 120px 20px;
+    color: var(--white);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  header#hero h1, header#hero p, header#hero a {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeUp 1s forwards;
+  }
+  header#hero h1 { animation-delay: 0.2s; font-size: 2rem; font-weight:600; }
+  header#hero p { animation-delay: 0.6s; font-size: 1.2rem; font-weight:300; margin-top:8px; }
+  header#hero a { animation-delay: 1s; margin-top:24px; background: var(--white); color: var(--primary-brown); padding:12px 24px; border-radius:5px; font-weight:600; text-decoration:none; }
+
+  @keyframes fadeUp {
+    to { opacity:1; transform: translateY(0); }
+  }
+
+  /* SECTIONS */
+  section {
+    padding: 60px 20px;
+  }
+
+  section:nth-child(even) {
+    background: var(--bg-light);
+  }
+
+  section h2 {
+    text-align: center;
+    color: var(--primary-brown);
+    margin-bottom: 20px;
+    font-size: 1.6rem;
+    font-weight:600;
+  }
+
+  section p, section ul {
+    text-align: center;
+    color: var(--text-medium);
+    margin-bottom: 18px;
+  }
+
+  section ul {
+    list-style: none;
+  }
+
+  section ul li {
+    margin: 6px 0;
+  }
+
+  /* Responsive */
+  @media(max-width:768px){
+    header#hero h1 { font-size:1.6rem; }
+    header#hero p { font-size:1rem; }
+  }
+
+</style>
 </head>
 <body>
 
@@ -83,23 +127,22 @@
   <a href="#about">About</a>
   <a href="#services">Services</a>
   <a href="#skills">Skills</a>
-  <a href="#tools">Tools</a>
   <a href="#reviews">Reviews</a>
-  <a href="#contact">Contact</a>
+  <a href="#tools">Tools</a>
   <a href="#contact" class="cta">Consult</a>
 </nav>
 
 <!-- HERO -->
-<section id="hero">
-  <h1>Helping startups & founders to stay organized, focused & free to grow</h1>
+<header id="hero">
+  <h1>Helping startups & founders stay organized, focused & free to grow</h1>
   <p>Powered by Your Growth VA</p>
   <a href="#contact">Consult</a>
-</section>
+</header>
 
 <!-- ABOUT -->
 <section id="about">
-  <h2>Meet Me / About</h2>
-  <p>I’m Excel Osayande, Your Growth VA. I help startups & founders stay organized, focused, and free to grow by managing emails, calendars, projects, and community tasks. My goal is to make your business smoother so you can focus on scaling and growth.</p>
+  <h2>About Me</h2>
+  <p>I’m Excel Osayande, Your Growth VA — helping founders stay organized and focused. I streamline your daily tasks so you’re free to grow.</p>
 </section>
 
 <!-- SERVICES -->
@@ -108,35 +151,34 @@
   <ul>
     <li>Email Management</li>
     <li>Calendar Scheduling</li>
-    <li>Project Management</li>
-    <li>Community Management</li>
-    <li>Graphic & Social Media Design</li>
+    <li>Project & Community Management</li>
+    <li>Design & Admin Support</li>
   </ul>
 </section>
 
 <!-- SKILLS -->
 <section id="skills">
   <h2>Skills</h2>
-  <p>Administrative Skills | Design | Organization | Communication | Problem Solving</p>
-</section>
-
-<!-- TOOLS -->
-<section id="tools">
-  <h2>Tools I Use</h2>
-  <p>Figma | Canva | PixelLab | Excel | Google Workspace | Trello | Notion</p>
+  <p>Administrative | Organization | Communication | Problem Solving</p>
 </section>
 
 <!-- REVIEWS -->
 <section id="reviews">
   <h2>Reviews</h2>
-  <p>Client testimonials will go here. Highlight past clients or showcase recommendations.</p>
+  <p>Client testimonials will go here.</p>
+</section>
+
+<!-- TOOLS -->
+<section id="tools">
+  <h2>Tools I Use</h2>
+  <p>Figma | Canva | PixelLab | Trello | Notion | Google Workspace</p>
 </section>
 
 <!-- CONTACT -->
 <section id="contact">
   <h2>Contact</h2>
   <p>Email: <a href="mailto:excelosayande9@gmail.com">excelosayande9@gmail.com</a></p>
-  <a href="mailto:excelosayande9@gmail.com" class="btn">Consult</a>
+  <p><a href="mailto:excelosayande9@gmail.com" class="btn">Consult</a></p>
 </section>
 
 </body>
